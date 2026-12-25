@@ -1,0 +1,1 @@
+import{lt as e,ot as t}from"./index-CBoQNZYw.js";var n=e(t(),1),r=()=>()=>{};function i(e){return n.useSyncExternalStore(r,()=>!0,()=>!1)?e:{}}export{i as t};

@@ -1,0 +1,1 @@
+import{L as e,a,at as i,lt as r,n,ot as o,t}from"./index-CBoQNZYw.js";var s=r(o()),c=i();function l(){let{name:i}=t.useParams(),{isAdmin:r,isCrm:o}=e(),l=s.useMemo(()=>{let e=n[i];return{...e,canEdit:e.edit===`admin`?r:e.edit!==`crm`||o,canDelete:r}},[i,r,o]);return c.jsx(a,{def:l},i)}export{l as component};
